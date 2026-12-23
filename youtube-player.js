@@ -62,7 +62,7 @@ function setupPlayer() {
   const playerVars = { playsinline: 1, origin: location.origin };
   if (item.kind === 'playlist') Object.assign(playerVars, { listType: 'playlist', list: item.id });
   player = new YT.Player('player', {
-    width: '100%', height: '100%',
+    host: 'https://www.youtube-nocookie.com', width: '100%', height: '100%',
     ...(item.kind === 'video' ? {videoId:item.id} : {}),
     playerVars,
     events: {
